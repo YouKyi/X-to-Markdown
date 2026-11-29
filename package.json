@@ -23,7 +23,7 @@
     "sign": "pnpm check && node tools/sign.mjs"
   },
   "devDependencies": {
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.10",
     "esbuild": "0.28.2",
     "linkedom": "0.18.15",
     "typescript": "7.0.2",
